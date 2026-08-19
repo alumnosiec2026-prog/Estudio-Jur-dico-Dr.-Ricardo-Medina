@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Jurídico Dr. Ricardo Medina",
+  "description": "Sitio profesional de asesoría legal integral para empresas, derecho comercial, societario y corporativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
